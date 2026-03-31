@@ -29,7 +29,6 @@
 ## Activity 2 - Function Tree
 
 > 📌 Upload your function tree image in the wiki and paste like below:
-C:\Users\Nagaraj\Downloads\ChatGPT Image Mar 15, 2026, 08_31_42 PM.png
 
 ```md
-![Function Tree](images/function-tree.png)
+![Function Tree](C:\Users\Nagaraj\Downloads\ChatGPT Image Mar 15, 2026, 08_31_42 PM.png)
