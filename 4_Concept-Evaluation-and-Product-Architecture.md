@@ -111,9 +111,9 @@
 
 ---
 
-## Activity 3 : Interaction Details
 
-### Subsystem 1
+
+### 4.5 Subsystem 1
 
 <table>
 <tr>
@@ -251,17 +251,4 @@
 
 </table>
 
----
 
-## Interpretation of Interaction
-
-- **Subsystem 1 (Input)** interacts strongly with Subsystem 2 and 3 in terms of spatial and material flow.  
-- **Subsystem 2 (Mixing)** has the highest interaction with other subsystems.  
-- **Subsystem 3 (Power)** mainly provides energy and has minimal data/material interaction.  
-- **Subsystem 4 (Output)** interacts mainly for material flow and final product collection.  
-
----
-
-## Conclusion
-
-The interaction matrix shows that the **mixing subsystem is the core unit**, while input and output subsystems handle material flow, and the power subsystem supports the system operation. This ensures a well-coordinated and efficient product architecture.
