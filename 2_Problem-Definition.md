@@ -1,1 +1,123 @@
-.
+# 3. Problem Definition
+
+## Need statement
+Create a bot that will write a given text.
+
+---
+
+## 3.1 Question and Answer
+
+<table>
+<tr>
+<th>Sl.no</th>
+<th>Question</th>
+<th>Answer</th>
+<th>Objective</th>
+<th>Function</th>
+<th>Constraint</th>
+</tr>
+
+<tr>
+<td>1</td>
+<td>Should the machine be automatic?</td>
+<td>Fully automatic except input text uploading</td>
+<td align="center">✅</td>
+<td></td>
+<td></td>
+</tr>
+
+<tr>
+<td>2</td>
+<td>What is the decided budget?</td>
+<td>5000</td>
+<td></td>
+<td></td>
+<td align="center">✅</td>
+</tr>
+
+<tr>
+<td>3</td>
+<td>Should there be an indicator if the process is ongoing?</td>
+<td>No</td>
+<td></td>
+<td align="center">✅</td>
+<td></td>
+</tr>
+
+<tr>
+<td>4</td>
+<td>What source of power should it consume?</td>
+<td>Electricity (eco friendly)</td>
+<td></td>
+<td align="center">✅</td>
+<td></td>
+</tr>
+
+<tr>
+<td>5</td>
+<td>How many pieces of text should be written at once?</td>
+<td>1</td>
+<td></td>
+<td></td>
+<td align="center">✅</td>
+</tr>
+
+<tr>
+<td>6</td>
+<td>How should the look of the machine be?</td>
+<td>Aesthetically pleasing</td>
+<td align="center">✅</td>
+<td></td>
+<td></td>
+</tr>
+
+<tr>
+<td>7</td>
+<td>What is the time limit to prepare the bot?</td>
+<td>3 months</td>
+<td></td>
+<td align="center">✅</td>
+<td></td>
+</tr>
+
+<tr>
+<td>8</td>
+<td>What is the source of text?</td>
+<td>Manual input</td>
+<td></td>
+<td></td>
+<td align="center">✅</td>
+</tr>
+
+<tr>
+<td>9</td>
+<td>What type of substrate is required for writing?</td>
+<td>On a sheet of paper</td>
+<td></td>
+<td></td>
+<td align="center">✅</td>
+</tr>
+
+<tr>
+<td>10</td>
+<td>Should there be any portability?</td>
+<td>Yes</td>
+<td align="center">✅</td>
+<td></td>
+<td></td>
+</tr>
+
+<tr>
+<td>11</td>
+<td>How should the usage facility be?</td>
+<td>As easy as possible</td>
+<td align="center">✅</td>
+<td></td>
+<td></td>
+</tr>
+
+</table>
+
+---
+
+## 3.2 Basic survey and requirements
