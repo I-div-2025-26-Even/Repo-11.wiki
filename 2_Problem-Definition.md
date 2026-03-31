@@ -1,7 +1,7 @@
 # 3. Problem Definition
 
 ## Need statement
-Create a bot that will write a given text.
+Create a snack mixing machine that mixes the uniformly and should obtain the flavourful snack
 
 ---
 
