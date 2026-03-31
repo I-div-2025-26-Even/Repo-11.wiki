@@ -86,49 +86,11 @@
 
 ---
 
-## Result of Concept Evaluation
 
-From the Pugh chart analysis:
-
-- **Design 4** is selected as the best concept (Datum reference with highest stability).
-- **Design 1** and **Design 3** perform moderately.
-- **Design 2** performs the worst due to higher negative score.
 
 ---
 
-## Selected Concept
 
-The final selected concept is **Design 4**, as it provides a balanced performance across all objectives such as safety, ease of use, portability, and cost.
 
----
 
-## Product Architecture
 
-The product architecture of the snack mixing machine is divided into four main subsystems:
-
-### 1. Input Subsystem
-- Load snack ingredients  
-- Store ingredients  
-- Feed ingredients into the mixing chamber  
-
-### 2. Mixing Subsystem
-- Rotating drum/blades  
-- Agitation of ingredients  
-- Uniform mixing mechanism  
-
-### 3. Power Subsystem
-- Electrical power supply  
-- Motor to drive mixing mechanism  
-
-### 4. Output Subsystem
-- Discharge mixed snacks  
-- Collection of final product  
-
----
-
-## Product Architecture Diagram
-
-> 📌 Upload your architecture / function tree image here
-
-```md
-![Product Architecture](images/function-tree.png)
