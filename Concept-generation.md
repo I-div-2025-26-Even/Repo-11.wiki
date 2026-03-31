@@ -178,20 +178,3 @@ Based on evaluation, the selected concept is:
 
 ---
 
-## Final Concept Description
-
-The proposed snack mixing machine is a semi-automatic system designed to mix different snack items uniformly. The machine uses a **DC motor** to provide rotational motion to a **rotating drum**, ensuring proper mixing without damaging the snacks.  
-
-The system is powered using an **electric supply**, making it efficient and suitable for continuous use. A **push button control system** is used for simple and user-friendly operation.  
-
-The mixing container is made of **food-grade plastic**, ensuring hygiene and safety during food processing. The mixed snacks are dispensed through a **bottom outlet**, allowing easy collection of the final product.  
-
-The design is compact, portable, and suitable for small-scale and domestic applications.
-
----
-
-## Conclusion
-
-The designed snack mixing machine fulfills all the required objectives, constraints, and functions. It ensures uniform mixing, maintains hygiene, operates efficiently with low power, and is easy to use.  
-
-The final concept is cost-effective, safe, and practical for real-world implementation.
