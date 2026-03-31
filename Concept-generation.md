@@ -165,16 +165,4 @@
 
 ---
 
-## Selected Concept
-
-Based on evaluation, the selected concept is:
-
-- **Mixing Motion:** DC Motor  
-- **Mixing Mechanism:** Rotating Drum  
-- **Power Source:** Electric Supply  
-- **Control System:** Push Button  
-- **Container Material:** Food Grade Plastic  
-- **Dispensing Method:** Bottom Outlet  
-
----
 
