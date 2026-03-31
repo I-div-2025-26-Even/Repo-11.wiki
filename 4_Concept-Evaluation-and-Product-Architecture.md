@@ -91,6 +91,7 @@
 
 
 
-
-
+## PRODUCT ARCHITECTURE
+## FUNCTION CLUSTERING
+<img width="1536" height="1024" alt="ChatGPT Image Mar 23, 2026, 03_20_29 PM" src="https://github.com/user-attachments/assets/7b676446-2843-4102-aabd-7b3df4423151" />
 
