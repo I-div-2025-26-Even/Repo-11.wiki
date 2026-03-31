@@ -31,4 +31,4 @@
 > 📌 Upload your function tree image in the wiki and paste like below:
 
 ```md
-![Function Tree](C:\Users\Nagaraj\Downloads\ChatGPT Image Mar 15, 2026, 08_31_42 PM.png)
+![Function Tree](images/function-tree.png)
