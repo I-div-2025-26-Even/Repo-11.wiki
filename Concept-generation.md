@@ -32,3 +32,166 @@
 <img width="1536" height="1024" alt="ChatGPT Image Mar 15, 2026, 08_31_42 PM" src="https://github.com/user-attachments/assets/d6016617-a30f-456c-a110-de7f63abb6d3" />
 
 
+## Activity 3 - Morphological Chart
+
+<table>
+<tr>
+<th>Serial No.</th>
+<th>Subfunctions</th>
+<th>Means 1</th>
+<th>Means 2</th>
+<th>Means 3</th>
+<th>Means 4</th>
+</tr>
+
+<tr>
+<td>1</td>
+<td>Provide mixing motion</td>
+<td>DC motor</td>
+<td>servo motor</td>
+<td>gear motor</td>
+<td>stepper motor</td>
+</tr>
+
+<tr>
+<td>2</td>
+<td>Mixing mechanism</td>
+<td>Ribbon Blades</td>
+<td>Curved blades</td>
+<td>paddle type</td>
+<td>Rotating drum</td>
+</tr>
+
+<tr>
+<td>3</td>
+<td>Power source</td>
+<td>Electric supply</td>
+<td>Battery</td>
+<td>Solar panel</td>
+<td>Adapter</td>
+</tr>
+
+<tr>
+<td>4</td>
+<td>Control system</td>
+<td>Push button</td>
+<td>Speed regulator</td>
+<td>Touch control panel</td>
+<td>on/off button</td>
+</tr>
+
+<tr>
+<td>5</td>
+<td>Container material</td>
+<td>food grade plastic</td>
+<td>Aluminum</td>
+<td>Polycarbonate</td>
+<td>Transparent acrylic</td>
+</tr>
+
+<tr>
+<td>6</td>
+<td>Dispensing method</td>
+<td>Bottom outlet</td>
+<td>side outlet</td>
+<td>removable bowl</td>
+<td>Tilting container</td>
+</tr>
+
+</table>
+
+---
+
+## Concept Design
+
+<table>
+<tr>
+<th>Subfunctions</th>
+<th>Concept 1</th>
+<th>Concept 2</th>
+<th>Concept 3</th>
+<th>Concept 4</th>
+</tr>
+
+<tr>
+<td>Provide mixing motion</td>
+<td>DC motor</td>
+<td>servo motor</td>
+<td>gear motor</td>
+<td>stepper motor</td>
+</tr>
+
+<tr>
+<td>Mixing mechanism</td>
+<td>Ribbon Blades</td>
+<td>Curved blades</td>
+<td>paddle type</td>
+<td>Rotating drum</td>
+</tr>
+
+<tr>
+<td>Power source</td>
+<td>Electric supply</td>
+<td>Battery</td>
+<td>Solar panel</td>
+<td>Adapter</td>
+</tr>
+
+<tr>
+<td>Control system</td>
+<td>Push button</td>
+<td>Speed regulator</td>
+<td>Touch control panel</td>
+<td>on/off button</td>
+</tr>
+
+<tr>
+<td>Container material</td>
+<td>food grade plastic</td>
+<td>Aluminum</td>
+<td>Polycarbonate</td>
+<td>Transparent acrylic</td>
+</tr>
+
+<tr>
+<td>Dispensing method</td>
+<td>Bottom outlet</td>
+<td>side outlet</td>
+<td>removable bowl</td>
+<td>Tilting container</td>
+</tr>
+
+</table>
+
+---
+
+## Selected Concept
+
+Based on evaluation, the selected concept is:
+
+- **Mixing Motion:** DC Motor  
+- **Mixing Mechanism:** Rotating Drum  
+- **Power Source:** Electric Supply  
+- **Control System:** Push Button  
+- **Container Material:** Food Grade Plastic  
+- **Dispensing Method:** Bottom Outlet  
+
+---
+
+## Final Concept Description
+
+The proposed snack mixing machine is a semi-automatic system designed to mix different snack items uniformly. The machine uses a **DC motor** to provide rotational motion to a **rotating drum**, ensuring proper mixing without damaging the snacks.  
+
+The system is powered using an **electric supply**, making it efficient and suitable for continuous use. A **push button control system** is used for simple and user-friendly operation.  
+
+The mixing container is made of **food-grade plastic**, ensuring hygiene and safety during food processing. The mixed snacks are dispensed through a **bottom outlet**, allowing easy collection of the final product.  
+
+The design is compact, portable, and suitable for small-scale and domestic applications.
+
+---
+
+## Conclusion
+
+The designed snack mixing machine fulfills all the required objectives, constraints, and functions. It ensures uniform mixing, maintains hygiene, operates efficiently with low power, and is easy to use.  
+
+The final concept is cost-effective, safe, and practical for real-world implementation.
