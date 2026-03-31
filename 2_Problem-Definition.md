@@ -121,3 +121,76 @@ Create a snack mixing machine that mixes the uniformly and should obtain the fla
 ---
 
 ## 3.2 Basic survey and requirements
+
+Basic survey was conducted to understand the requirements of the system including functionality, cost, usability, and performance expectations.
+
+---
+
+## 3.3 Identifying client's objectives
+
+<table>
+<tr>
+<th>Sl no.</th>
+<th>Objectives</th>
+</tr>
+
+<tr><td>1</td><td>Fully automatic bot</td></tr>
+<tr><td>2</td><td>Lightweight</td></tr>
+<tr><td>3</td><td>Economical</td></tr>
+<tr><td>4</td><td>Eco-friendly</td></tr>
+<tr><td>5</td><td>Portable</td></tr>
+<tr><td>6</td><td>Easy to use</td></tr>
+
+</table>
+
+---
+
+## Problem definition version 1.1
+
+Design an automatic, lightweight, efficient, aesthetically pleasing, economical, eco-friendly, portable, easy to use bot that can write a given text.
+
+---
+
+## 3.4 Identifying Constraints
+
+<table>
+<tr>
+<th>Sl no.</th>
+<th>Constraints</th>
+</tr>
+
+<tr><td>1</td><td>Budget of Rs. 5000</td></tr>
+<tr><td>2</td><td>1 piece of text at a time</td></tr>
+<tr><td>3</td><td>Manual input</td></tr>
+<tr><td>4</td><td>Time limit of 3 months</td></tr>
+
+</table>
+
+---
+
+## Problem Definition version 1.2
+
+Design an automatic, lightweight, efficient, aesthetically pleasing, economical, eco-friendly, portable, easy to use bot that should be compact within the dimensions 2ft × 2ft × 2ft under a budget of Rs. 5000 within 3 months of time that can write a given block of text.
+
+---
+
+## 3.5 Establishing the Functions
+
+<table>
+<tr>
+<th>Sl.no</th>
+<th>Functions</th>
+</tr>
+
+<tr><td>1</td><td>Consumes Electricity as power source</td></tr>
+<tr><td>2</td><td>Takes manual text as input</td></tr>
+<tr><td>3</td><td>Adjusts the pen to proper coordinates after writing a letter</td></tr>
+<tr><td>4</td><td>Writes the text on a given sheet of paper</td></tr>
+
+</table>
+
+---
+
+## Problem Definition version 1.3
+
+Design an automatic, lightweight, efficient, aesthetically pleasing, economical, eco-friendly, portable, easy to use bot that should be compact within the dimensions 2ft × 2ft × 2ft, under a budget of Rs. 5000 within 3 months of time that can take manual input text and write it on a sheet of paper.
