@@ -87,6 +87,7 @@
 
 ## Selected design
 
+<img width="815" height="547" alt="Screenshot 2026-03-31 230014" src="https://github.com/user-attachments/assets/f43f904e-c770-4169-bc32-c4005401864d" />
 
 
 
