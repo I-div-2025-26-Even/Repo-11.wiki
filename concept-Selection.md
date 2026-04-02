@@ -17,24 +17,23 @@ A durable and hygienic stainless steel bowl is placed below the containers to co
 3. Ribbon Blade Mechanism
 Inside the mixing bowl, a ribbon-type blade ensures uniform mixing by continuously circulating the ingredients.
 
-### 4. DC Motor
+ 4. DC Motor
 A DC motor drives the ribbon blade, providing controlled rotational motion for efficient mixing.
 
-### 5. Push Buttons (Control Panel)
+ 5. Push Buttons (Control Panel)
 The front panel contains push buttons used to:
 - Start/stop the machine  
 - Select ingredients  
 - Control mixing duration  
-
-### 6. Frame/Structure
+6. Frame/Structure
 A sturdy frame supports all components, ensuring stability during operation.
 
-### 7. Bottom Outlet
+ 7. Bottom Outlet
 After mixing, the final product is discharged through the bottom outlet for collection or further processing.
 
 ---
 
-## Working Principle
+Working Principle
 
 1. Ingredients are stored in separate top containers.  
 2. When the system is activated, selected ingredients are released into the mixing bowl.  
