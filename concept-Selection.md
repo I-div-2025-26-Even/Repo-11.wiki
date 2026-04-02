@@ -2,20 +2,19 @@
 <img width="1204" height="875" alt="Screenshot 2026-04-02 132628" src="https://github.com/user-attachments/assets/9bd3679b-c91a-403f-a26f-12a4ce350b76" />
 
 
-## Overview
+Overview
 The proposed system is an **automated ingredient mixing machine** designed to accurately dispense and mix multiple ingredients in a controlled manner. It is suitable for applications such as food preparation, pharmaceuticals, or small-scale industrial mixing where precision and consistency are important.
 
 ---
 
-## Main Components
-
-### 1. Ingredient Containers (Top Section)
+ Main Components
+ 1. Ingredient Containers (Top Section)
 Multiple containers are mounted at the top of the system. Each container stores a specific ingredient and is equipped with a controlled outlet to release the required quantity into the mixing bowl.
 
-### 2. Mixing Bowl (Stainless Steel)
+2. Mixing Bowl (Stainless Steel)
 A durable and hygienic stainless steel bowl is placed below the containers to collect and mix the ingredients.
 
-### 3. Ribbon Blade Mechanism
+3. Ribbon Blade Mechanism
 Inside the mixing bowl, a ribbon-type blade ensures uniform mixing by continuously circulating the ingredients.
 
 ### 4. DC Motor
