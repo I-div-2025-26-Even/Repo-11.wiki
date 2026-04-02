@@ -85,17 +85,14 @@
 </table>
 
 
-## 4.1 Selected design
-
-<img width="815" height="547" alt="Screenshot 2026-03-31 230014" src="https://github.com/user-attachments/assets/f43f904e-c770-4169-bc32-c4005401864d" />
 
 
 
-## 4.3 PRODUCT ARCHITECTURE
-## 4.4 FUNCTION CLUSTERING
+## 4.1 PRODUCT ARCHITECTURE
+## 4.2 FUNCTION CLUSTERING
 <img width="1536" height="1024" alt="ChatGPT Image Mar 23, 2026, 03_20_29 PM" src="https://github.com/user-attachments/assets/7b676446-2843-4102-aabd-7b3df4423151" />
 ----
-4.5 Subsystem List
+4.3 Subsystem List
 
 <table>
 <tr>
@@ -114,7 +111,7 @@
 
 
 
-###  4.51 Subsystem 1
+###  4.31 Subsystem 1
 
 <table>
 <tr>
@@ -149,7 +146,7 @@
 
 
 
-### 4.52 Subsystem 2
+### 4.32 Subsystem 2
 
 <table>
 <tr>
@@ -184,7 +181,7 @@
 
 ---
 
-### 4.53 Subsystem 3
+### 4.33 Subsystem 3
 
 <table>
 <tr>
@@ -219,7 +216,7 @@
 
 ---
 
-### 4.54 Subsystem 4
+### 4.34 Subsystem 4
 
 <table>
 <tr>
