@@ -173,6 +173,9 @@ Design a semi-automatic, lightweight, efficient, economical, eco-friendly, porta
 </table>
 
 ---
+## Problem Definition version 1.2
+Design a semi-automatic, lightweight, efficient, economical, eco-friendly, portable, and easy-to-use snack mixing machine.
+machine that handles 800–1000 g per batch, consumes low power, and remains compact within 1.5 ft.
 
 ## 3.5 Establishing the Functions
 
@@ -186,12 +189,9 @@ Design a semi-automatic, lightweight, efficient, economical, eco-friendly, porta
 
 ---
 
-## Problem Definition version 1.2
 
-Design a semi-automatic snack mixing machine that handles 800–1000 g per batch, consumes low power, and remains compact within 1.5 ft.
-
----
 
 ## Problem Definition version 1.3
-
-Design a semi-automatic snack mixing machine that follows a simple process (Load → Mix → Dispense) and ensures uniform mixing using rotational motion.
+Design a semi-automatic, lightweight, efficient, economical, eco-friendly, portable, and easy-to-use snack mixing machine.
+machine that handles 800–1000 g per batch, consumes low power, and remains compact within 1.5 ft
+and  that follows a simple process (Load → Mix → Dispense) and ensures uniform mixing using rotational motion.
