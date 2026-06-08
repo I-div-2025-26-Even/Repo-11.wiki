@@ -32,3 +32,38 @@ Servo motor
 
 <img width="295" height="324" alt="image" src="https://github.com/user-attachments/assets/19fddc4a-05bc-4949-9584-c0fb4691755a" />
 
+6.2 3D parts
+  6.2.1 3D parts
+
+Base
+
+<img width="500" height="160" alt="Screenshot 2026-06-08 225042" src="https://github.com/user-attachments/assets/fcb73dda-7be9-4398-84c3-c2f6fa02bde2" />
+
+Container
+
+<img width="300" height="200" alt="Screenshot 2026-06-08 230212" src="https://github.com/user-attachments/assets/4301085f-0653-4a9e-9277-918fb1902267" />
+
+Container holder
+
+<img width="300" height="160" alt="Screenshot 2026-06-08 225237" src="https://github.com/user-attachments/assets/3294a02d-c5e1-47bc-ae41-59ceaf7decfe" />
+
+Side rod
+
+<img width="130" height="200" alt="Screenshot 2026-06-08 225329" src="https://github.com/user-attachments/assets/7f19a45e-554c-42d8-beab-25d4a7688003" />
+
+Shaft
+
+<img width="300" height="160" alt="Screenshot 2026-06-08 225817" src="https://github.com/user-attachments/assets/1f492e2d-4fb5-4ae6-82ef-3ff2649251df" />
+
+Slider
+
+<img width="208" height="210" alt="Screenshot 2026-06-08 225754" src="https://github.com/user-attachments/assets/d37844cd-3032-4af9-9951-4934dc125266" />
+
+  6.2.2  3D assemblies
+
+<img width="450" height="180" alt="image" src="https://github.com/user-attachments/assets/a9a0e3f4-fb90-429b-a565-17cec2c9972f" />
+
+ 6.2.3 Circuit diagram 
+
+<img width="450" height="180" alt="WhatsApp Image 2026-06-08 at 11 36 22 PM" src="https://github.com/user-attachments/assets/50790437-9393-4410-9db0-f22172985dcd" />
+
