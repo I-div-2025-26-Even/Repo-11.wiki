@@ -6,19 +6,19 @@ Base
 
 Container
 
-<img width="200" height="160" alt="WhatsApp Image 2026-06-08 at 11 10 01 PM" src="https://github.com/user-attachments/assets/98404401-fcb6-4f87-bda0-ef28624ad546" />
+<img width="300" height="200" alt="WhatsApp Image 2026-06-08 at 11 10 01 PM" src="https://github.com/user-attachments/assets/98404401-fcb6-4f87-bda0-ef28624ad546" />
 
 Container holder
 
-<img width="208" height="141" alt="WhatsApp Image 2026-06-08 at 11 11 51 PM" src="https://github.com/user-attachments/assets/634759ed-587f-45f8-b8f6-ccd89fa4fc7d" />
+<img width="300" height="161" alt="WhatsApp Image 2026-06-08 at 11 11 51 PM" src="https://github.com/user-attachments/assets/634759ed-587f-45f8-b8f6-ccd89fa4fc7d" />
 
 Side rod
 
-<img width="90" height="160" alt="WhatsApp Image 2026-06-08 at 11 12 33 PM" src="https://github.com/user-attachments/assets/3f653ca4-2771-47b5-a89e-6aef4d08aba6" />
+<img width="130" height="200" alt="WhatsApp Image 2026-06-08 at 11 12 33 PM" src="https://github.com/user-attachments/assets/3f653ca4-2771-47b5-a89e-6aef4d08aba6" />
 
 Shaft
 
-<img width="200" height="160" alt="WhatsApp Image 2026-06-08 at 11 13 12 PM" src="https://github.com/user-attachments/assets/b4a7a846-8ed7-4bbd-bf26-de17c5f790e6" />
+<img width="300" height="160" alt="WhatsApp Image 2026-06-08 at 11 13 12 PM" src="https://github.com/user-attachments/assets/b4a7a846-8ed7-4bbd-bf26-de17c5f790e6" />
 
 Slider
 
@@ -26,7 +26,7 @@ Slider
 
 Slider holder
 
-<img width="90" height="160" alt="WhatsApp Image 2026-06-08 at 11 14 28 PM" src="https://github.com/user-attachments/assets/6db3f0c0-d743-4d3d-b0f4-1a8ca1f52428" />
+<img width="130" height="180" alt="WhatsApp Image 2026-06-08 at 11 14 28 PM" src="https://github.com/user-attachments/assets/6db3f0c0-d743-4d3d-b0f4-1a8ca1f52428" />
 
 Servo motor
 
