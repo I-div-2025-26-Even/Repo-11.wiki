@@ -1,4 +1,4 @@
-6.1 2D sketches of all parts 
+## 6.1 2D sketches of all parts 
 
 Base
 
@@ -32,7 +32,7 @@ Servo motor
 
 <img width="295" height="324" alt="image" src="https://github.com/user-attachments/assets/19fddc4a-05bc-4949-9584-c0fb4691755a" />
 
-6.2 3D parts
+## 6.2 3D parts
   6.2.1 3D parts
 
 Base
@@ -64,7 +64,7 @@ Slider
 <img width="982" height="817" alt="Screenshot 2026-06-10 201758" src="https://github.com/user-attachments/assets/e4ea92a5-59b0-408e-b557-b93f325b7b2a" />
 
 
- 6.2.3 Circuit diagram 
+ ##  6.2.3 Circuit diagram 
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/6e7f8d34-700a-4bc3-a5c4-bfb21c741fa0" />
 
 
