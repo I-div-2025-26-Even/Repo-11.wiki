@@ -61,9 +61,10 @@ Slider
 
   6.2.2  3D assemblies
 
-<img width="450" height="180" alt="image" src="https://github.com/user-attachments/assets/a9a0e3f4-fb90-429b-a565-17cec2c9972f" />
+<img width="982" height="817" alt="Screenshot 2026-06-10 201758" src="https://github.com/user-attachments/assets/e4ea92a5-59b0-408e-b557-b93f325b7b2a" />
+
 
  6.2.3 Circuit diagram 
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/6e7f8d34-700a-4bc3-a5c4-bfb21c741fa0" />
 
-<img width="450" height="180" alt="WhatsApp Image 2026-06-08 at 11 36 22 PM" src="https://github.com/user-attachments/assets/50790437-9393-4410-9db0-f22172985dcd" />
 
